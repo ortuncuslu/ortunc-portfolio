@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ortunç Uslu · UX/UI Designer Portfolio</title>
+<meta name="description" content="Ortunç Uslu, UX/UI designer and METU Industrial Design student. UX case studies, graphic work and resume.">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#f2a51c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ortunç Uslu">
+<meta property="og:title" content="Ortunç Uslu · UX/UI Designer">
+<meta property="og:description" content="UX case studies, graphic work and resume of Ortunç Uslu, UX/UI designer and METU Industrial Design student.">
+<meta property="og:image" content="https://ortunc.xyz/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://ortunc.xyz/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ortunç Uslu · UX/UI Designer">
+<meta name="twitter:image" content="https://ortunc.xyz/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Rock+Salt&family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a designer's personal wall, loud, raw, warm
+   IDEA a painted studio wall / sketchbook spread: crayon scrawls, crossed-out words, flat paint blocks, taped sheets
+   PICTURE a hand-drawn wall in the hero (cursor, idea-head, paint blocks, scribbled words) + a drawn artwork per project
+   COLOUR raw canvas ground, black ink + the tattoo's own crayon trio: mustard, cerulean blue, vermilion (--y --b --r)
+   TYPE Permanent Marker display + Rock Salt scrawls + Archivo text
+   LAYOUT laptop: giant name across, intro left / wall right; phone: name, wall, intro stacked */
+:root{color-scheme:light dark;--bg:light-dark(#f5efe3,#131211);--ink:light-dark(#141210,#f2ead7);--soft:light-dark(#5a5248,#b9ae9b);--paper:light-dark(#fffaf0,#1e1c1a);--y:#f2a51c;--b:light-dark(#2378c8,#4a9be6);--r:#e3382b;--k:#141210}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Archivo,system-ui,sans-serif;overflow-x:clip}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.07;background-image:radial-gradient(var(--ink) .6px,transparent .7px);background-size:5px 5px;z-index:0}
+a{color:inherit}
+img{max-width:100%}
+.band{position:relative;padding-block:clamp(36px,5vw,80px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto;position:relative}
+.mk{font-family:"Permanent Marker",Archivo,sans-serif;font-weight:400;letter-spacing:.01em}
+.scr{font-family:"Rock Salt",cursive;font-size:14px;line-height:1.5}
+h2{font-family:"Permanent Marker",sans-serif;font-weight:400;font-size:clamp(34px,5vw,52px);line-height:1.05;margin:0 0 .4em;text-wrap:balance}
+h3{font-family:"Permanent Marker",sans-serif;font-weight:400;font-size:clamp(26px,3vw,34px);line-height:1.05;margin:0 0 .3em}
+p{margin:0 0 1em;max-width:62ch}
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:3px solid var(--ink)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;padding:10px max(5vw,16px)}
+nav .tag{font-family:"Permanent Marker",sans-serif;font-size:22px;text-decoration:none;margin-right:auto;background:var(--y);color:var(--k);padding:0 10px;transform:rotate(-2deg)}
+nav a.l{font-weight:800;text-decoration:none;padding:10px 2px;min-height:44px;display:inline-flex;align-items:center}
+nav a.l:hover,nav a.l:focus-visible{text-decoration:line-through 3px var(--r)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--b);outline-offset:3px}
+/* hero */
+.hero{padding-top:clamp(24px,4vw,56px)}
+.name{font-family:"Permanent Marker",sans-serif;font-size:clamp(58px,13vw,176px);line-height:.92;margin:0;letter-spacing:-.01em}
+.name span{display:inline-block}
+.name .u{position:relative}
+.name .u::after{content:"";position:absolute;left:-2%;right:-2%;bottom:.08em;height:.16em;background:var(--r);z-index:-1;transform:rotate(-1.5deg)}
+.role{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin:16px 0 0}
+.chip{font-family:"Permanent Marker",sans-serif;font-size:20px;background:var(--ink);color:var(--bg);padding:2px 12px;transform:rotate(1deg)}
+.heroGrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,56px);align-items:center;margin-top:clamp(18px,3vw,36px)}
+.intro p{font-size:18px}
+.intro .big{font-family:"Permanent Marker",sans-serif;font-size:clamp(26px,3vw,34px);line-height:1.15;margin-bottom:.6em}
+.wall{position:relative;aspect-ratio:600/520}
+.wall svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:6px 20px;font-family:"Permanent Marker",sans-serif;font-size:19px;text-decoration:none;border:3px solid var(--ink);background:var(--paper);box-shadow:5px 5px 0 var(--ink);transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translate(2px,2px);box-shadow:3px 3px 0 var(--ink)}
+.btn.y{background:var(--y);color:var(--k);border-color:var(--k)}
+/* about */
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:28px}
+.fact{padding:20px 18px 18px;color:var(--k);position:relative}
+.fact:nth-child(1){background:var(--y);transform:rotate(-1.2deg)}
+.fact:nth-child(2){background:var(--b);color:#fff;transform:rotate(.8deg)}
+.fact:nth-child(3){background:var(--paper);color:var(--ink);border:3px solid var(--ink);transform:rotate(-.6deg)}
+.fact:nth-child(4){background:var(--r);color:#fff;transform:rotate(1.3deg)}
+.fact b{display:block;font-family:"Permanent Marker",sans-serif;font-weight:400;font-size:24px;line-height:1.1;margin-bottom:6px}
+.fact span{font-size:15.5px;line-height:1.45;display:block}
+.talk{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(28px,4vw,56px);align-items:center}
+.talk+div .facts{margin-top:0}
+.me{margin:0;position:relative;background:#fff;padding:10px 10px 40px;border:3px solid var(--k);box-shadow:8px 8px 0 var(--k);transform:rotate(-2.5deg);max-width:360px}
+.me::before{content:"";position:absolute;z-index:2;top:-14px;left:50%;width:96px;height:26px;margin-left:-48px;background:color-mix(in srgb,var(--b) 75%,transparent);transform:rotate(4deg)}
+.me .ph{display:block;position:relative}
+.me img{display:block;width:100%;height:auto}
+.me figcaption{position:absolute;left:14px;bottom:8px;color:var(--k);font-size:15px}
+.bubble{position:relative;background:var(--paper);border:4px solid var(--ink);border-radius:46% 54% 50% 50% / 14% 12% 18% 16%;padding:clamp(24px,3.5vw,44px) clamp(24px,4vw,52px);box-shadow:6px 6px 0 var(--y)}
+.bubble::before,.bubble::after{content:"";position:absolute;top:58%;width:0;height:0;border-style:solid}
+.bubble::before{left:-34px;border-width:16px 36px 16px 0;border-color:transparent var(--ink) transparent transparent;transform:rotate(-14deg)}
+.bubble::after{left:-24px;border-width:11px 27px 11px 0;border-color:transparent var(--paper) transparent transparent;transform:rotate(-14deg);margin-top:5px}
+.bubble p{font-size:18px;margin:0}
+@media(max-width:760px){.talk{grid-template-columns:minmax(0,1fr);justify-items:center}.me{max-width:250px}.bubble{border-radius:24px}.bubble::before{left:50%;top:-34px;margin-left:-16px;border-width:0 16px 36px 16px;border-color:transparent transparent var(--ink) transparent;transform:none}.bubble::after{left:50%;top:-23px;margin-left:-11px;margin-top:0;border-width:0 11px 27px 11px;border-color:transparent transparent var(--paper) transparent;transform:none}}
+.aboutGrid{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start}
+.toolsRow{margin-top:clamp(28px,4vw,48px);display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 32px}
+.toolsRow h3{margin:0}
+.tools{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 28px}
+.tools li{font-family:"Permanent Marker",sans-serif;font-size:clamp(22px,2.4vw,30px);line-height:1.35;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.tools li em{font-family:"Rock Salt",cursive;font-style:normal;font-size:13.5px;color:var(--soft)}
+.tools li:first-child span{position:relative}
+.tools li:first-child span::after{content:"";position:absolute;inset:-6px -12px;border:3px solid var(--r);border-radius:50%;transform:rotate(-4deg)}
+.cross{text-decoration:line-through 4px var(--r)}
+/* work */
+.work{border-top:3px solid var(--ink)}
+.proj{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(20px,4vw,56px);align-items:center;padding-block:clamp(28px,4vw,52px);border-bottom:2px dashed color-mix(in srgb,var(--ink) 40%,transparent)}
+.proj:last-child{border-bottom:0}
+.proj:nth-child(even) .art{order:2}
+.art{position:relative;aspect-ratio:4/3;border:3px solid var(--ink);box-shadow:8px 8px 0 var(--ink);overflow:hidden}
+.art svg{position:absolute;inset:0;width:100%;height:100%}
+.kind{display:inline-block;font-weight:800;font-size:13.5px;padding:2px 10px;border:2px solid var(--ink);margin-bottom:12px}
+.proj ul{margin:0 0 18px;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.proj ul li{font-size:14px;font-weight:600;background:var(--paper);border:2px solid var(--ink);padding:2px 10px}
+.proj a.more{font-family:"Permanent Marker",sans-serif;font-size:19px;text-decoration:underline 3px var(--r);text-underline-offset:5px;display:inline-flex;min-height:44px;align-items:center}
+/* graphics */
+.gfx{background:var(--ink);color:var(--bg)}
+.gfx h2,.gfx p{color:var(--bg)}
+.mason{columns:3 260px;column-gap:clamp(20px,3vw,40px);margin-top:36px}
+.piece{break-inside:avoid;margin:0 0 clamp(28px,4vw,48px);position:relative;display:block;width:100%;padding:10px;background:#fff;border:0;color:var(--k);text-align:left;font:inherit;cursor:zoom-in;transition:transform .2s}
+.piece:nth-child(3n+1){transform:rotate(-1.4deg)}
+.piece:nth-child(3n+2){transform:rotate(1deg)}
+.piece:nth-child(3n){transform:rotate(-.4deg)}
+.piece:hover{transform:rotate(0) scale(1.02)}
+.piece::before{content:"";position:absolute;z-index:2;top:-12px;left:50%;width:84px;height:24px;margin-left:-42px;background:color-mix(in srgb,var(--y) 80%,transparent);transform:rotate(-4deg)}
+.piece:nth-child(even)::before{background:color-mix(in srgb,var(--b) 70%,transparent);transform:rotate(3deg)}
+.piece img,.piece video{display:block;width:100%;height:auto;background:#ddd}
+.piece .cap{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-top:9px}
+.piece .cap b{font-family:"Permanent Marker",sans-serif;font-weight:400;font-size:19px;line-height:1.15}
+.piece .cap i{font-style:normal;font-size:13px;font-weight:600;white-space:nowrap;color:#5a5248}
+.piece .play{position:absolute;top:20px;right:20px;background:var(--r);color:#fff;font-weight:800;font-size:13px;padding:2px 8px}
+dialog#lb{border:0;padding:0;background:transparent;max-width:min(96vw,1100px);max-height:96vh;width:100%}
+dialog#lb::backdrop{background:rgba(10,9,8,.88)}
+.lbIn{display:flex;flex-direction:column;max-height:94vh}
+.lbMedia{display:grid;place-items:center;min-height:0;flex:1}
+.lbMedia img,.lbMedia video{max-width:100%;max-height:80vh;width:auto;height:auto;display:block;border:6px solid #fff}
+.lbBar{display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:10px;color:#f5efe3;padding-top:12px}
+.lbBar p{margin:0;font-size:15px}
+.lbBar p b{font-family:"Permanent Marker",sans-serif;font-weight:400;font-size:21px;margin-right:8px}
+.lbBtns{display:flex;gap:8px}
+.lbBtns button{min-width:48px;min-height:48px;font-size:20px;font-weight:800;background:#f5efe3;color:var(--k);border:3px solid var(--k);cursor:pointer}
+.lbBtns button:hover{background:var(--y)}
+/* contact */
+.contact{background:var(--y);color:var(--k)}
+.contact h2{font-size:clamp(40px,7vw,84px);max-width:14ch}
+.contact .mail{font-family:"Permanent Marker",sans-serif;font-size:clamp(22px,3.4vw,38px);word-break:break-word;text-decoration:underline 4px var(--r);text-underline-offset:6px}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.links .btn{background:#fff;color:var(--k);border-color:var(--k);box-shadow:5px 5px 0 var(--k)}
+.cGrid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:32px;align-items:end}
+.stamp{justify-self:end;width:min(260px,100%);aspect-ratio:1}
+.stamp svg{width:100%;height:100%}
+footer{background:var(--k);color:#f2ead7;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+/* vesty case */
+.case{margin:clamp(24px,4vw,44px) 0 clamp(12px,2vw,24px);padding:clamp(20px,3.5vw,44px);background:var(--paper);border:3px solid var(--ink);box-shadow:10px 10px 0 var(--ink);position:relative}
+.case::before{content:"";position:absolute;top:-16px;left:clamp(30px,8vw,120px);width:110px;height:28px;background:color-mix(in srgb,var(--y) 80%,transparent);transform:rotate(-3deg)}
+.caseTop{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(20px,4vw,56px);align-items:center;padding-right:56px}
+.caseName{font-size:clamp(56px,9vw,112px);line-height:.9;margin:4px 0 12px}
+.pitch{font-size:18px}
+.meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 24px;margin:18px 0 0}
+.meta div{border-top:2px solid var(--ink);padding-top:6px}
+.meta dt{font-size:13px;font-weight:800;color:var(--soft)}
+.meta dd{margin:0;font-weight:600}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.stats div{padding:16px;color:var(--k)}
+.stats div:nth-child(1){background:var(--y)}
+.stats div:nth-child(2){background:var(--r);color:#fff}
+.stats div:nth-child(3){background:var(--b);color:#fff}
+.stats div:nth-child(4){background:var(--k);color:#f5efe3}
+.stats b{display:block;font-family:"Permanent Marker",sans-serif;font-weight:400;font-size:clamp(40px,5vw,60px);line-height:1}
+.stats span{display:block;font-size:14.5px;line-height:1.35;margin-top:6px}
+.strip{display:flex;gap:clamp(14px,2vw,26px);overflow-x:auto;scroll-snap-type:x mandatory;margin:clamp(24px,4vw,40px) calc(-1*clamp(20px,3.5vw,44px));padding:28px clamp(20px,3.5vw,44px) 30px;background:var(--y);border-block:3px solid var(--ink)}
+.strip figure{flex:1 0 170px;max-width:230px;margin:0;scroll-snap-align:start;display:flex;flex-direction:column;align-items:center;gap:10px}
+.strip figure:nth-child(even){transform:translateY(18px)}
+.strip figcaption{color:var(--k);text-align:center;font-size:14px;white-space:nowrap;position:relative;padding-bottom:16px}
+.strip figcaption::after{content:"";position:absolute;left:50%;bottom:0;width:2px;height:12px;background:var(--k);transform:rotate(8deg)}
+.strip img{display:block;width:100%;height:auto;filter:drop-shadow(6px 6px 0 rgba(20,18,16,.85))}
+.caseCols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,40px);margin-bottom:24px}
+.caseCols h4{font-family:"Permanent Marker",sans-serif;font-weight:400;font-size:24px;margin:0 0 10px}
+.caseCols p,.caseCols li{font-size:15.5px}
+blockquote{margin:0 0 12px;padding:12px 14px;border-left:5px solid var(--r);background:color-mix(in srgb,var(--r) 8%,transparent);font-style:italic}
+blockquote cite{display:block;font-style:normal;font-size:13px;font-weight:700;margin-top:6px;color:var(--soft)}
+.steps{margin:0;padding-left:22px}
+.steps li{margin-bottom:6px}
+.wins{list-style:none;margin:0;padding:0}
+.wins li{margin-bottom:8px;padding-left:22px;position:relative}
+.wins li::before{content:"✓";position:absolute;left:0;font-weight:800;color:var(--r)}
+@media(max-width:900px){.caseTop{grid-template-columns:minmax(0,1fr)}.caseCols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.meta{grid-template-columns:minmax(0,1fr)}.strip figure{flex-basis:62%}.strip figure:nth-child(even){transform:none}}
+.corner{position:absolute;top:14px;right:14px;z-index:3;width:52px;height:52px;display:grid;place-items:center;font-size:28px;font-weight:800;text-decoration:none;background:var(--y);color:var(--k);border:3px solid var(--k);box-shadow:4px 4px 0 var(--k);transition:transform .12s,box-shadow .12s}
+.corner:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--k);background:var(--r);color:#fff}
+.toggle{margin-top:8px;cursor:pointer;font:inherit;font-family:"Permanent Marker",sans-serif;font-size:19px}
+.toggle span{display:inline-block;margin-left:6px;transition:transform .2s}
+.toggle[aria-expanded=true] span{transform:rotate(180deg)}
+.peek{position:relative;height:clamp(260px,30vw,380px);display:flex;justify-content:center;align-items:flex-end}
+.peek img{height:100%;width:auto;filter:drop-shadow(6px 6px 0 rgba(20,18,16,.85));position:relative}
+.peek img:nth-child(1){transform:rotate(-8deg) translate(30px,10px);height:86%}
+.peek img:nth-child(2){z-index:2}
+.peek img:nth-child(3){transform:rotate(8deg) translate(-30px,10px);height:86%}
+.caseTop2{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(20px,4vw,56px);align-items:start;margin-top:clamp(24px,4vw,40px);padding-top:clamp(20px,3vw,32px);border-top:2px dashed color-mix(in srgb,var(--ink) 40%,transparent)}
+.caseTop2 .meta{margin:0}
+@media(max-width:900px){.caseTop2{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.caseTop{padding-right:0}.case .kind{max-width:calc(100% - 60px)}.peek{height:240px}.corner{width:46px;height:46px;font-size:24px}}
+.strip.blue{background:var(--b)}
+.strip.red{background:var(--r)}
+.strip.red figcaption{color:#fff}
+.strip.red figcaption::after{background:#fff}
+.strip.blue figcaption{color:#fff}
+.strip.blue figcaption::after{background:#fff}
+.case+.case{margin-top:clamp(36px,5vw,56px)}
+.peekImg{justify-self:center;width:min(100%,380px);background:#fff;padding:10px;border:3px solid var(--k);box-shadow:8px 8px 0 var(--k);transform:rotate(2deg);position:relative}
+.peekImg::before{content:"";position:absolute;top:-14px;left:50%;width:96px;height:26px;margin-left:-48px;background:color-mix(in srgb,var(--r) 70%,transparent);transform:rotate(-3deg)}
+.peekImg img{display:block;width:100%;height:auto}
+.strip.gal{background:var(--k);align-items:flex-start}
+.strip.gal figcaption{color:#f5efe3}
+.strip.gal figcaption::after{background:#f5efe3}
+.strip.gal figure{flex:0 0 auto;max-width:none;width:auto}
+.strip.gal figure:nth-child(even){transform:translateY(14px)}
+.strip.gal img{height:clamp(200px,22vw,280px);width:auto;max-width:none;border:6px solid #fff;filter:none;box-shadow:6px 6px 0 rgba(0,0,0,.5)}
+@media(max-width:600px){.strip.gal figure{flex-basis:auto}.strip.gal img{height:220px}}
+.phys{margin:clamp(36px,5vw,56px) 0 clamp(12px,2vw,24px);padding:clamp(20px,3.5vw,44px);background:var(--k);color:#f5efe3;border:3px solid var(--k);box-shadow:10px 10px 0 var(--y);position:relative}
+.phys .kind{border-color:#f5efe3}
+.phys .pitch{max-width:62ch;padding-right:56px}
+.physGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.5vw,30px);margin-top:26px}
+.pcard{display:flex;flex-direction:column;background:#fff;color:var(--k);text-decoration:none;border:3px solid #f5efe3;transition:transform .15s,box-shadow .15s}
+.pcard:nth-child(1){transform:rotate(-1deg)}
+.pcard:nth-child(2){transform:rotate(.8deg)}
+.pcard:nth-child(3){transform:rotate(-.5deg)}
+.pcard:hover,.pcard:focus-visible{transform:rotate(0) translate(-2px,-2px);box-shadow:6px 6px 0 var(--r)}
+.pimg{display:block;aspect-ratio:4/3;overflow:hidden;background:#f5efe3}
+.pimg.red{background:var(--r);display:grid;place-items:center}
+.pimg img{width:100%;height:100%;object-fit:cover;display:block}
+.pimg.red img{object-fit:contain;width:92%;height:92%}
+.pbody{display:flex;flex-direction:column;gap:6px;padding:14px 16px 16px}
+.pbody b{font-family:"Permanent Marker",sans-serif;font-weight:400;font-size:26px;line-height:1.1;display:flex;justify-content:space-between}
+.pbody b i{font-style:normal;font-family:Archivo,sans-serif;font-weight:800;font-size:20px;background:var(--y);border:2px solid var(--k);width:32px;height:32px;display:grid;place-items:center}
+.pbody>span{font-size:15px;line-height:1.45}
+.pbody em{font-style:normal;font-size:13px;font-weight:700;color:#5a5248;margin-top:auto}
+@media(max-width:760px){.physGrid{grid-template-columns:minmax(0,1fr)}.phys .pitch{padding-right:0}}
+/* resume */
+.resume{border-top:3px solid var(--ink)}
+.rHead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:24px}
+.rHead h2{margin:0}
+.cv{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(24px,4vw,64px);background:var(--paper);border:3px solid var(--ink);box-shadow:8px 8px 0 var(--ink);padding:clamp(20px,3vw,40px)}
+.cv h3{font-size:clamp(24px,2.4vw,30px);margin:0 0 14px}
+.side h3:not(:first-child){margin-top:28px}
+.tl{list-style:none;margin:0;padding:0;border-left:4px solid var(--ink);margin-left:6px}
+.tl>li{position:relative;padding:0 0 22px 22px}
+.tl>li:last-child{padding-bottom:0}
+.tl>li::before{content:"";position:absolute;left:-12px;top:6px;width:16px;height:16px;border:3px solid var(--ink);background:var(--y);transform:rotate(45deg)}
+.tl>li:nth-child(3n+2)::before{background:var(--b)}
+.tl>li:nth-child(3n)::before{background:var(--r)}
+.tl .when{font-weight:800;font-size:14px;white-space:nowrap}
+.tl .role{display:block;font-family:"Permanent Marker",sans-serif;font-size:21px;line-height:1.2;margin:2px 0}
+.tl .org{font-weight:600}
+.tl .meta{display:block;font-size:14.5px;color:var(--soft)}
+.tl ul{list-style:disc;margin:6px 0 0;padding-left:18px;font-size:15px}
+.plain{list-style:none;margin:0;padding:0}
+.plain li{margin-bottom:10px;line-height:1.4}
+.plain b{display:block;font-weight:800}
+.plain span{font-size:14.5px;color:var(--soft)}
+.chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{font-size:14px;font-weight:600;border:2px solid var(--ink);padding:2px 10px}
+@media(max-width:760px){.cv{grid-template-columns:minmax(0,1fr)}}
+/* motion */
+.draw path.d{stroke-dasharray:1;stroke-dashoffset:1;animation:dr 1.1s ease-out forwards}
+@keyframes dr{to{stroke-dashoffset:0}}
+@media(prefers-reduced-motion:reduce){.draw path.d{animation:none;stroke-dashoffset:0}html{scroll-behavior:auto}.btn{transition:none}}
+@media(max-width:900px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.aboutGrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.heroGrid{grid-template-columns:minmax(0,1fr)}.wall{order:-1}.proj{grid-template-columns:minmax(0,1fr)}.proj:nth-child(even) .art{order:0}.sheets{grid-template-columns:repeat(2,minmax(0,1fr))}.cGrid{grid-template-columns:minmax(0,1fr)}.stamp{justify-self:start;width:170px}}
+@media(max-width:600px){.facts{grid-template-columns:minmax(0,1fr)}nav .tag{font-size:19px}nav a.l{font-size:15px}}
+</style>
+<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments);};</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="tag" href="#me">Ortunç ©</a>
+    <a class="l" href="#me">Me</a>
+    <a class="l" href="#work">UX work</a>
+    <a class="l" href="#graphics">Graphics</a>
+    <a class="l" href="#contact">Contact</a>
+    <a class="l" href="#resume">Resume</a>
+  </div>
+</nav>
+
+<header class="band hero" id="me">
+  <div class="wrap">
+    <h1 class="name"><span>Ortunç</span> <span class="u">Uslu</span></h1>
+    <div class="role"><span class="chip">UX / UI designer</span><span class="scr">industrial designer at heart</span></div>
+    <div class="heroGrid">
+      <div class="intro">
+        <p class="big">I design where physical products and screens meet.</p>
+        <p>Industrial Design student at METU, graduating in January 2027, and a long-term UX/UI design intern at Emeklilik Gözetim Merkezi. I've also completed a three-month interaction design internship at ODTÜ Teknokent's Product Studio and a graduation project in collaboration with ikas.</p>
+        <div class="cta">
+          <a class="btn y" href="#work">See the work</a>
+          <a class="btn" href="#graphics">Graphic wall</a>
+        </div>
+      </div>
+      <div class="wall draw" aria-hidden="true"><svg id="wall" viewBox="0 0 600 520" preserveAspectRatio="xMidYMid meet"></svg></div>
+    </div>
+  </div>
+</header>
+
+<section class="band" aria-labelledby="about-h">
+  <div class="wrap aboutGrid">
+    <div class="talk">
+      <figure class="me">
+        <span class="ph"><img src="media/me_dark.jpg" alt="Ortunç Uslu, curly hair, black hoodie, looking into the camera" width="800" height="1000"></span>
+        <figcaption class="scr">hi, it's me</figcaption>
+      </figure>
+      <div class="bubble">
+        <h2 id="about-h">Form follows function.</h2>
+        <p>Hey, I'm Ortunç. I start every project with the people who will use it: what they want to achieve, how they move through their day and what makes them feel at ease. I listen first, map the journey, then prototype and test until the experience feels effortless, like it was always meant to work that way.</p>
+      </div>
+    </div>
+    <div>
+      <div class="facts">
+        <div class="fact"><b>EGM</b><span>Long-term UX/UI design intern since October 2026.</span></div>
+        <div class="fact"><b>Teknokent</b><span>Interaction designer at Product Studio, Digital Product School Türkiye.</span></div>
+        <div class="fact"><b>METU</b><span>Industrial Design, graduating January 2027.</span></div>
+        <div class="fact"><b>Pro Carton 2025</b><span>Young Designers Award finalist, Video Award winner.</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap toolsRow">
+    <h3>Tools in the pocket</h3>
+    <ul class="tools">
+      <li><span>Figma</span><em>daily</em></li>
+      <li>Illustrator</li>
+      <li>Photoshop</li>
+      <li>Procreate<em>sketches first</em></li>
+      <li>Fusion 360<em>for real objects</em></li>
+      <li>Siemens NX</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band work" id="work" aria-labelledby="work-h">
+  <div class="wrap">
+    <h2 id="work-h">Selected UX work</h2>
+    <p>Four digital products and a shelf of physical ones. Each starts with a real everyday problem.</p>
+
+    <article class="case" aria-labelledby="vesty-h">
+      <a class="corner" href="https://www.behance.net/gallery/253223339/VESTY-APP" aria-label="Open the full VESTY case study on Behance" title="Full case study on Behance">↗</a>
+      <div class="caseTop">
+        <div>
+          <span class="kind">Featured case study · Mobile app</span>
+          <h3 id="vesty-h" class="caseName">VESTY</h3>
+          <p class="pitch">An AI wardrobe assistant. Digitize the clothes you already own, then let an AI stylist build outfits and try them on a 3D avatar before you get dressed.</p>
+          <button type="button" class="btn y toggle" aria-expanded="false" aria-controls="vesty-more">See the case study <span aria-hidden="true">↓</span></button>
+        </div>
+        <div class="peek" aria-hidden="true">
+          <img src="media/v_tryon.webp" alt="" width="548" height="1067">
+          <img src="media/v_avatar.webp" alt="" width="523" height="1038">
+          <img src="media/v_pick.webp" alt="" width="523" height="1038">
+        </div>
+      </div>
+      <div class="caseMore" id="vesty-more" hidden>
+      <div class="caseTop2">
+        <div>
+          <dl class="meta">
+            <div><dt>Time</dt><dd>3 months, academic project</dd></div>
+            <div><dt>Team</dt><dd>Group · research + UI, end to end</dd></div>
+            <div><dt>Role</dt><dd>UX/UI design</dd></div>
+            <div><dt>Tools</dt><dd>Figma, Miro, FigJam</dd></div>
+          </dl>
+        </div>
+        <div class="stats">
+          <div><b>6</b><span>in-depth user interviews</span></div>
+          <div><b>78%</b><span>of users experience decision fatigue</span></div>
+          <div><b>40%</b><span>less onboarding time with AI guidance</span></div>
+          <div><b>94%</b><span>AI outfit compatibility score</span></div>
+        </div>
+      </div>
+      <div class="strip" tabindex="0" aria-label="VESTY app screens">
+        <figure><figcaption class="scr">browse a piece</figcaption><img src="media/v_detail.webp" alt="Product detail screen: oversized ribbed knit sweater with a Try with My Closet button" width="548" height="1067" loading="lazy"></figure>
+        <figure><figcaption class="scr">AR try-on</figcaption><img src="media/v_tryon.webp" alt="AR try-on screen: avatar wearing the sweater, with an AI assistant asking Do you need help?" width="548" height="1067" loading="lazy"></figure>
+        <figure><figcaption class="scr">3D avatar</figcaption><img src="media/v_avatar.webp" alt="3D avatar wearing a pink dress, AI assistant adding sunglasses" width="523" height="1038" loading="lazy"></figure>
+        <figure><figcaption class="scr">pick from your closet</figcaption><img src="media/v_pick.webp" alt="Wardrobe category picker: tops, dresses, outerwear, bottoms and more, with an I am ready to shine button" width="523" height="1038" loading="lazy"></figure><figure><figcaption class="scr">lock a piece</figcaption><img src="media/v_locked.webp" alt="Your Choices: a pink handbag locked in, the AI stylist ready to style the rest" width="523" height="1038" loading="lazy"></figure>
+        <figure><figcaption class="scr">AI stylist at work</figcaption><img src="media/v_stylist.webp" alt="AI stylist character saying I'm working on it" width="523" height="1038" loading="lazy"></figure>
+      </div>
+      <div class="caseCols">
+        <div>
+          <h4>The problem</h4>
+          <blockquote>"Every morning I don't know what to wear. My closet is full, but I feel like I have no clothes at all."<cite>Defne, 24, university student, persona</cite></blockquote>
+          <p>Most people forget what they already own, struggle to picture combinations, and end up regretting purchases.</p>
+        </div>
+        <div>
+          <h4>The process</h4>
+          <ol class="steps">
+            <li>6 in-depth interviews on habits and frustrations</li>
+            <li>Two personas: Defne, 24, and Mert, 29</li>
+            <li>Journey map from awareness to loyalty</li>
+            <li>Design system: warm neutrals, Nunito, avatar set</li>
+            <li>Usability tests with 5 users</li>
+          </ol>
+        </div>
+        <div>
+          <h4>The outcome</h4>
+          <ul class="wins">
+            <li><b>3-step onboarding</b>, no mandatory fields</li>
+            <li><b>100%</b> onboarding completion; "I am ready to shine" got the highest click-through</li>
+            <li><b>40%</b> less drop-off than the previous version</li>
+            <li><b>0</b> critical usability errors in 5 user tests</li>
+          </ul>
+        </div>
+      </div>
+      </div>
+    </article>
+    <article class="case" aria-labelledby="sports-h">
+      <a class="corner" href="https://www.behance.net/gallery/253223427/METU-Sports-Sports-booking-activity-sharing" aria-label="Open the full METU Sports case study on Behance" title="Full case study on Behance">↗</a>
+      <div class="caseTop">
+        <div>
+          <span class="kind">Case study · Mobile app</span>
+          <h3 id="sports-h" class="caseName">METU Sports</h3>
+          <p class="pitch">Book campus sports facilities, set up activities and find people to play with. One app for the whole sports life of METU.</p>
+          <button type="button" class="btn y toggle" aria-expanded="false" aria-controls="sports-more">See the case study <span aria-hidden="true">↓</span></button>
+        </div>
+        <div class="peek" aria-hidden="true">
+          <img src="media/m_facilities.webp" alt="" width="445" height="927">
+          <img src="media/m_feed.webp" alt="" width="444" height="920">
+          <img src="media/m_book.webp" alt="" width="445" height="928">
+        </div>
+      </div>
+      <div class="caseMore" id="sports-more" hidden>
+      <div class="caseTop2">
+        <div>
+          <dl class="meta">
+            <div><dt>Time</dt><dd>2 months, academic project, fall 2024</dd></div>
+            <div><dt>Team</dt><dd>Group · research + UI, end to end</dd></div>
+            <div><dt>Role</dt><dd>UX/UI design</dd></div>
+            <div><dt>Tools</dt><dd>Figma, Miro, FigJam</dd></div>
+          </dl>
+        </div>
+        <div class="stats">
+          <div><b>3</b><span>user profiles: user, community and staff</span></div>
+          <div><b>3</b><span>personas built from in-depth interviews</span></div>
+          <div><b>30+</b><span>screens in one connected system</span></div>
+          <div><b>Live</b><span>occupancy colours, the feature testers valued most</span></div>
+        </div>
+      </div>
+      <div class="strip blue" tabindex="0" aria-label="METU Sports app screens">
+        <figure><figcaption class="scr">activity feed</figcaption><img src="media/m_feed.webp" alt="Activity feed with tennis, swimming, yoga and cycling activity cards and a pool closure announcement" width="444" height="920" loading="lazy"></figure>
+        <figure><figcaption class="scr">campus map</figcaption><img src="media/m_map.webp" alt="Campus map with sports and landmark pins, The C Statue selected" width="444" height="920" loading="lazy"></figure><figure><figcaption class="scr">chat to meet up</figcaption><img src="media/m_chat.webp" alt="Chat between Joseph and his instructor arranging to meet before a game" width="444" height="920" loading="lazy"></figure>
+        <figure><figcaption class="scr">pick a facility</figcaption><img src="media/m_facilities.webp" alt="Facilities list: pool, tennis courts, Barrack Sports Hall, Big Sport Center" width="445" height="927" loading="lazy"></figure>
+        <figure><figcaption class="scr">book a session</figcaption><img src="media/m_book.webp" alt="Make reservation screen with session slots coloured by live occupancy" width="445" height="928" loading="lazy"></figure>
+        <figure><figcaption class="scr">earn rewards</figcaption><img src="media/m_reward.webp" alt="Congratulations banner: you have reached your 100th activity" width="445" height="927" loading="lazy"></figure>
+      </div>
+      <div class="caseCols">
+        <div>
+          <h4>The problem</h4>
+          <blockquote>"Wants to play tennis, but doesn't have any friends who play tennis."<cite>Bahar, Head of Physics Department, persona</cite></blockquote>
+          <p>No online booking, full gyms, cancelled classes, scattered club announcements and no easy way for newcomers to find people to play with.</p>
+        </div>
+        <div>
+          <h4>The process</h4>
+          <ol class="steps">
+            <li>In-depth interviews with students and staff</li>
+            <li>Three personas: Bahar, Duru and Jessica</li>
+            <li>Journey map of Bahar's tennis activity</li>
+            <li>Lo-fi wireframes drafted on paper</li>
+            <li>Navigation built around user, community and staff profiles</li>
+          </ol>
+        </div>
+        <div>
+          <h4>The outcome</h4>
+          <ul class="wins">
+            <li><b>Profile-based navigation</b>, since one feed can't serve three user types</li>
+            <li><b>Green, orange, red</b> live occupancy on every session</li>
+            <li><b>One flow</b>: facility, booking, sharing, confirmation, reward</li>
+            <li><b>30+ screens</b> for reservations, activities, messaging, maps and rewards</li>
+          </ul>
+        </div>
+      </div>
+      </div>
+    </article>
+    <article class="case" aria-labelledby="pulse-h">
+      <a class="corner" href="https://www.behance.net/gallery/253223619/PulsePoint" aria-label="Open the full PulsePoint case study on Behance" title="Full case study on Behance">↗</a>
+      <div class="caseTop">
+        <div>
+          <span class="kind">Case study · Mobile app · Health tech</span>
+          <h3 id="pulse-h" class="caseName">PulsePoint</h3>
+          <p class="pitch">First aid when it counts. An AI assistant walks you through an emergency step by step, and a digital medicine cabinet keeps track of your medication by scanning it.</p>
+          <button type="button" class="btn y toggle" aria-expanded="false" aria-controls="pulse-more">See the case study <span aria-hidden="true">↓</span></button>
+        </div>
+        <div class="peek" aria-hidden="true">
+          <img src="media/p_help.webp" alt="" width="428" height="833">
+          <img src="media/p_guide.webp" alt="" width="428" height="833">
+          <img src="media/p_drug.webp" alt="" width="394" height="758">
+        </div>
+      </div>
+      <div class="caseMore" id="pulse-more" hidden>
+      <div class="caseTop2">
+        <div>
+          <dl class="meta">
+            <div><dt>Time</dt><dd>2 months, academic project, spring 2025</dd></div>
+            <div><dt>Team</dt><dd>Solo · research + UI, end to end</dd></div>
+            <div><dt>Role</dt><dd>UX research, UX/UI design</dd></div>
+            <div><dt>Tools</dt><dd>Figma, Miro, FigJam</dd></div>
+          </dl>
+        </div>
+        <div class="stats">
+          <div><b>47</b><span>participants in the survey and app review</span></div>
+          <div><b>35</b><span>don't regularly keep track of their medication</span></div>
+          <div><b>34</b><span>google medication names in a crisis</span></div>
+          <div><b>29</b><span>want a step-by-step visual first aid guide</span></div>
+        </div>
+      </div>
+      <div class="strip red" tabindex="0" aria-label="PulsePoint app screens">
+        <figure><figcaption class="scr">one big HELP</figcaption><img src="media/p_help.webp" alt="Need urgent help? screen with a HELP button and a 112 emergency call button" width="428" height="833" loading="lazy"></figure>
+        <figure><figcaption class="scr">speak or type</figcaption><img src="media/p_guide.webp" alt="Emergency screen: Don't worry, we'll guide you step-by-step, with speak and type options" width="428" height="833" loading="lazy"></figure><figure><figcaption class="scr">AI assistant</figcaption><img src="media/p_chat.webp" alt="Emergency Assistant chat: the user describes an allergic rash, shares a photo and gets a Check Aid Steps for Allergy button" width="428" height="833" loading="lazy"></figure>
+        <figure><figcaption class="scr">step by step</figcaption><img src="media/p_step.webp" alt="Step 1 of an allergic reaction guide with an illustration of facial swelling, hives and wheezing" width="428" height="833" loading="lazy"></figure>
+        <figure><figcaption class="scr">medicine cabinet</figcaption><img src="media/p_cabinet.webp" alt="Medicine cabinet list with a Scan Your Meds button and category filters" width="394" height="758" loading="lazy"></figure>
+        <figure><figcaption class="scr">scan &amp; remind</figcaption><img src="media/p_drug.webp" alt="Paracetamol detail sheet with a lactose warning, how to use, Set Reminder and Taken Today buttons" width="394" height="758" loading="lazy"></figure>
+        <figure><figcaption class="scr">learn daily</figcaption><img src="media/p_dash.webp" alt="Care dashboard greeting İrem, with a CPR fact and top picks on burns and asthma" width="394" height="758" loading="lazy"></figure>
+      </div>
+      <div class="caseCols">
+        <div>
+          <h4>The problem</h4>
+          <blockquote>"I freeze up in moments of panic."<cite>Pain point from the user survey</cite></blockquote>
+          <p>18–24 year olds rarely track their medication and turn to Google in emergencies. Existing apps give incomplete or conflicting advice, with no source transparency.</p>
+        </div>
+        <div>
+          <h4>The process</h4>
+          <ol class="steps">
+            <li>Survey with 47 participants and a review of two existing apps</li>
+            <li>Three personas: İrem, Selim and Aslı</li>
+            <li>Journey map of İrem treating a cut hand</li>
+            <li>Lo-fi screens: dashboard, emergency, quiz, learning, cabinet</li>
+            <li>Design system with separate emergency and daily modes</li>
+          </ol>
+        </div>
+        <div>
+          <h4>The outcome</h4>
+          <ul class="wins">
+            <li><b>2 modes</b>: dark emergency with a red call to action, bright and calm for daily use</li>
+            <li><b>3 flows</b>: emergency help, medicine cabinet scanning, learning and quizzes</li>
+            <li><b>Each flow</b> answers a different persona's needs</li>
+            <li><b>112</b> is always one tap away on emergency screens</li>
+          </ul>
+        </div>
+      </div>
+      </div>
+    </article>
+    <article class="case" aria-labelledby="byte-h">
+      <a class="corner" href="https://www.behance.net/gallery/242752463/METUByte-Product-Management-for-UX-Case-Study" aria-label="Open the full METUByte case study on Behance" title="Full case study on Behance">↗</a>
+      <div class="caseTop">
+        <div>
+          <span class="kind">Case study · Product management for UX</span>
+          <h3 id="byte-h" class="caseName">METUByte</h3>
+          <p class="pitch">Is the cafeteria worth it today? Real food photos and peer ratings help METU students decide "go or skip" in seconds.</p>
+          <button type="button" class="btn y toggle" aria-expanded="false" aria-controls="byte-more">See the case study <span aria-hidden="true">↓</span></button>
+        </div>
+        <div class="peek" aria-hidden="true">
+          <img src="media/b_ratings.webp" alt="" width="522" height="1131">
+          <img src="media/b_home.webp" alt="" width="522" height="1131">
+          <img src="media/b_rate.webp" alt="" width="548" height="1157">
+        </div>
+      </div>
+      <div class="caseMore" id="byte-more" hidden>
+      <div class="caseTop2">
+        <div>
+          <dl class="meta">
+            <div><dt>Format</dt><dd>Academic studio project, agile sprints</dd></div>
+            <div><dt>Team</dt><dd>4 people · product manager, developer, 2 designers</dd></div>
+            <div><dt>Role</dt><dd>Designer</dd></div>
+            <div><dt>Tools</dt><dd>Figma, Notion, Lovable</dd></div>
+          </dl>
+        </div>
+        <div class="stats">
+          <div><b>8</b><span>user interviews</span></div>
+          <div><b>4</b><span>comparable campus apps reviewed</span></div>
+          <div><b>5</b><span>screens in the core "go or skip" flow</span></div>
+          <div><b>MVP</b><span>clarity prioritised over completeness</span></div>
+        </div>
+      </div>
+      <div class="strip" tabindex="0" aria-label="METUByte app screens">
+        <figure><figcaption class="scr">view daily menu</figcaption><img src="media/b_home.webp" alt="Home screen: Friday lunch menu with date picker, lunch/dinner toggle and Rate the menu card" width="522" height="1131" loading="lazy"></figure>
+        <figure><figcaption class="scr">ratings &amp; photos</figcaption><img src="media/b_ratings.webp" alt="Menu photos with the lunch rating card for taste, portion and harmony, plus reviews" width="522" height="1131" loading="lazy"></figure>
+        <figure><figcaption class="scr">scan at the table</figcaption><img src="media/b_qr.webp" alt="Scan QR Code screen to verify the user is in the cafeteria" width="548" height="1157" loading="lazy"></figure>
+        <figure><figcaption class="scr">rate the meal</figcaption><img src="media/b_rate.webp" alt="Lunch Rating screen with location verified and star ratings" width="548" height="1157" loading="lazy"></figure>
+        <figure><figcaption class="scr">leave feedback</figcaption><img src="media/b_review.webp" alt="Filled ratings with a comment and Send Review button" width="548" height="1157" loading="lazy"></figure>
+      </div>
+      <div class="caseCols">
+        <div>
+          <h4>The problem</h4>
+          <blockquote>"Going to the cafeteria feels like a gamble."<cite>Student insight</cite></blockquote>
+          <p>Menu names alone don't reflect real food. Students lose time, regret meals or skip them entirely.</p>
+        </div>
+        <div>
+          <h4>The process</h4>
+          <ol class="steps">
+            <li>8 user interviews and 4 campus apps reviewed</li>
+            <li>Core insight: users want confidence, not more options</li>
+            <li>Scoped an MVP: what to build, and what not to</li>
+            <li>Built and tested the flow in Lovable, sprint by sprint</li>
+          </ol>
+        </div>
+        <div>
+          <h4>The outcome</h4>
+          <ul class="wins">
+            <li><b>Decision-focused MVP</b> reduced hesitation</li>
+            <li><b>Peer ratings and photos</b> built trust faster than expected</li>
+            <li><b>METU-only access</b> made content reliable</li>
+            <li>Chose <b>speed and trust</b> over feature richness</li>
+          </ul>
+        </div>
+      </div>
+      </div>
+    </article>
+
+    <article class="phys" aria-labelledby="phys-h">
+      <a class="corner" href="https://www.behance.net/ortunuslu" aria-label="See all physical product projects on Behance" title="All projects on Behance">↗</a>
+      <span class="kind">Physical product design</span>
+      <h3 id="phys-h" class="caseName" style="font-size:clamp(40px,6vw,72px)">Objects &amp; systems</h3>
+      <p class="pitch">Industrial design work, from a studio headphone to a street pole and jewelry packaging. Open any of them for the full story on Behance.</p>
+      <div class="physGrid">
+        <a class="pcard" href="https://www.behance.net/gallery/253223723/VOII">
+          <span class="pimg"><img src="media/o_hero.jpg" alt="VOII headphones on a stand next to the speaker in a home studio" width="637" height="637" loading="lazy"></span>
+          <span class="pbody"><b>VOII <i aria-hidden="true">↗</i></b><span>Studio headphone and speaker set for amateur musicians. Sound stays in the room, tactile grooves guide visually impaired players.</span><em>Audio · Fusion 360, Blender</em></span>
+        </a>
+        <a class="pcard" href="https://www.behance.net/gallery/243204991/SafeStream-Urban-Flood-Alert-System">
+          <span class="pimg"><img src="media/s2_scene.jpg" alt="SafeStream flood alert pole glowing red on a rainy street" width="1200" height="1104" loading="lazy"></span>
+          <span class="pbody"><b>SafeStream <i aria-hidden="true">↗</i></b><span>A street pole that warns before the water rises, with light, sound, a screen and live flood data.</span><em>Urban safety · team of 4</em></span>
+        </a>
+        <a class="pcard" href="https://www.behance.net/gallery/253708473/wrap">
+          <span class="pimg red"><img src="media/w2_rise.webp" alt="The rise. packaging form opened, with an NFC tag" width="792" height="485" loading="lazy"></span>
+          <span class="pbody"><b>wrap. <i aria-hidden="true">↗</i></b><span>Packaging forms and a product-service system for small handmade jewelry sellers, with NFC that tells the maker's story.</span><em>Packaging · app + web tool</em></span>
+        </a>
+      </div>
+    </article>
+
+    <div id="projects"></div>
+  </div>
+</section>
+
+<section class="band gfx" id="graphics" aria-labelledby="gfx-h">
+  <div class="wrap">
+    <h2 id="gfx-h">The graphic wall</h2>
+    <div class="mason" id="mason"></div>
+  </div>
+</section>
+
+<dialog id="lb" aria-label="Artwork viewer">
+  <div class="lbIn">
+    <div class="lbMedia" id="lbMedia"></div>
+    <div class="lbBar">
+      <p id="lbCap"></p>
+      <div class="lbBtns">
+        <button type="button" id="lbPrev" aria-label="Previous piece">←</button>
+        <button type="button" id="lbNext" aria-label="Next piece">→</button>
+        <button type="button" id="lbClose" aria-label="Close viewer">✕</button>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<section class="band resume" id="resume" aria-labelledby="r-h">
+  <div class="wrap">
+    <div class="rHead">
+      <h2 id="r-h">Resume</h2>
+      <a class="btn" href="https://drive.google.com/file/d/16lk7JINnOo0VN691ceLzkFG0nuJklqd1/view?usp=sharing">PDF ↗</a>
+    </div>
+    <div class="cv">
+      <div>
+        <h3>Experience</h3>
+        <ol class="tl" id="tl"></ol>
+      </div>
+      <div class="side">
+        <h3>Education</h3>
+        <ul class="plain">
+          <li><b>Middle East Technical University</b><span>Industrial Design · 2022 – Jan 2027 (expected)</span></li>
+          <li><b>METU English Preparatory Program</b><span>2020 – 2022</span></li>
+        </ul>
+        <h3>Awards &amp; scholarships</h3>
+        <ul class="plain">
+          <li><b>Pro Carton Young Designers Award 2025</b><span>Finalist, Video Award winner</span></li>
+          <li><b>ODTÜ-MIST Scholarship</b></li>
+          <li><b>OMIM Scholarship</b></li>
+        </ul>
+        <h3>Skills</h3>
+        <ul class="chips"><li>UX design</li><li>UX research</li><li>Interaction design</li><li>Wireframing &amp; prototyping</li><li>3D modelling</li><li>Mold making &amp; casting</li></ul>
+        <h3>Languages</h3>
+        <ul class="plain"><li><b>Turkish</b><span>Native</span></li><li><b>English</b><span>B2</span></li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contact" aria-labelledby="c-h">
+  <div class="wrap cGrid">
+    <div>
+      <h2 id="c-h">Let's design user-friendly products together.</h2>
+      <p>Open to junior UX/UI roles, entry-level product vision positions and startup collaborations.</p>
+      <a class="mail" href="mailto:ortuncuslu06@gmail.com">ortuncuslu06@gmail.com</a>
+      <div class="links">
+        <a class="btn" href="https://www.linkedin.com/in/ortunc-uslu/">LinkedIn ↗</a>
+        <a class="btn" href="https://www.behance.net/ortunuslu">Behance ↗</a>
+        <a class="btn" href="#resume">Resume</a>
+      </div>
+    </div>
+    <div class="stamp" aria-hidden="true"><svg id="stamp" viewBox="0 0 200 200"></svg></div>
+  </div>
+</section>
+
+<footer class="band" style="padding-block:22px">
+  <div class="wrap"><span>© 2026 Ortunç Uslu</span></div>
+</footer>
+
+<script>
+{
+const R=seed=>{let s=seed;return()=>(s=s*16807%2147483647)/2147483647};
+const jit=(pts,r,j)=>pts.map(([x,y])=>[x+(r()-.5)*j,y+(r()-.5)*j]);
+const P=pts=>'M'+pts.map(p=>p[0].toFixed(1)+' '+p[1].toFixed(1)).join(' L');
+const circ=(cx,cy,rx,ry,r,n=22,over=1.12)=>{const a=[];const st=r()*6.28;for(let i=0;i<=n*over;i++){const t=st+i/n*6.283;a.push([cx+Math.cos(t)*rx*(1+(r()-.5)*.08),cy+Math.sin(t)*ry*(1+(r()-.5)*.08)])}return a};
+const seg=(x1,y1,x2,y2,n=6)=>Array.from({length:n+1},(_,i)=>[x1+(x2-x1)*i/n,y1+(y2-y1)*i/n]);
+const st=(d,c,w,cls='')=>`<path class="${cls}" pathLength="1" d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
+/* marker: drawn twice with fresh jitter */
+const mark=(pts,c,w,r,j=3,cls='')=>st(P(jit(pts,r,j)),c,w,cls)+st(P(jit(pts,r,j*.8)),c,w*.55,cls);
+const blob=(x,y,w,h,c,r,rot=0)=>{const p=[[x,y],[x+w*.5,y-4],[x+w,y+3],[x+w+3,y+h*.5],[x+w-2,y+h],[x+w*.5,y+h+4],[x-3,y+h-2],[x+2,y+h*.5]];return `<path d="${P(jit(p,r,10))}Z" fill="${c}" transform="rotate(${rot} ${x+w/2} ${y+h/2})"/>`};
+const txt=(x,y,s,size,c,rot=0,font='Permanent Marker')=>`<text x="${x}" y="${y}" font-family="${font},sans-serif" font-size="${size}" fill="${c}" transform="rotate(${rot} ${x} ${y})">${s}</text>`;
+const strike=(x,y,w,c,r)=>mark(seg(x-4,y,x+w+4,y-3,4),c,5,r,3);
+const K='var(--ink)',Y='var(--y)',B='var(--b)',RD='var(--r)',BG='var(--bg)';
+
+/* hero wall */
+{
+const r=R(7);let s='';
+s+=blob(40,40,300,210,Y,r,-3);
+s+=blob(300,250,250,200,B,r,2);
+s+=blob(70,330,130,130,RD,r,-6);
+/* grid sketch, partly crossed out */
+for(let i=0;i<5;i++){s+=mark(seg(360+i*40,40,360+i*40,200,3),K,2.4,r,2);s+=mark(seg(360,40+i*40,520,40+i*40,3),K,2.4,r,2)}
+s+=mark([[360,40],[520,200]],RD,6,r,4,'d')+mark([[520,40],[360,200]],RD,6,r,4,'d');
+/* cursor arrow, big */
+const cur=[[170,90],[170,330],[225,280],[262,360],[295,345],[258,268],[332,265],[170,90]];
+s+=`<path d="${P(jit(cur,r,5))}Z" fill="${BG}"/>`;
+s+=mark(cur,K,9,r,5,'d');
+/* idea head with rays */
+s+=mark(circ(430,350,52,58,r),K,7,r,2,'d');
+s+=mark([[412,342],[414,350]],K,7,r,1)+mark([[448,342],[450,350]],K,7,r,1);
+s+=mark([[410,378],[430,388],[452,376]],K,5,r,2);
+for(let i=0;i<9;i++){const a=-2.9+i*.36;s+=mark(seg(430+Math.cos(a)*72,350+Math.sin(a)*78,430+Math.cos(a)*104,350+Math.sin(a)*110,2),i%2?RD:K,5,r,3,'d')}
+/* words */
+s+=txt(54,292,'FORM',34,K,-4);
+s+=mark([[150,282],[200,276],[188,266],[200,276],[188,288]],K,5,r,2,'d');
+s+=txt(64,490,'FEELING',34,K,-2);
+s+=txt(372,236,'PIXEL',26,K,3);s+=strike(372,226,92,RD,r);
+s+=txt(470,500,'©',40,K,0);
+s+=txt(36,30,'SKETCH &gt; SCREEN',17,K,-2,'Rock Salt');
+s+=txt(470,256,'ID → UX',22,BG,-6);
+/* tally + scribbles */
+for(let i=0;i<4;i++)s+=mark(seg(230+i*12,420,232+i*12,462,2),K,4,r,2);
+s+=mark([[222,452],[290,428]],K,4,r,2);
+s+=mark([[530,300],[560,330],[530,360],[560,390]],K,4,r,3,'d');
+s+=mark([[96,368],[176,448]],K,5,r,3)+mark([[176,368],[96,448]],K,5,r,3);
+document.getElementById('wall').innerHTML=s;
+}
+
+/* project artworks */
+const art={
+vesty(r){let s=`<rect width="400" height="300" fill="${Y}"/>`;s+=blob(220,30,150,240,B,r,3);
+ s+=mark([[200,60],[200,46],[212,36],[224,46]],K,6,r,2);s+=mark([[200,64],[90,130],[310,130],[200,64]],K,8,r,4);
+ s+=mark(circ(300,92,20,22,r),K,5,r,1);s+=mark([[300,114],[300,200],[270,250]],K,6,r,3)+mark([[300,200],[330,250]],K,6,r,3)+mark([[268,150],[332,150]],K,6,r,3);
+ s+=mark([[110,170],[100,260],[180,260],[170,170],[140,190],[110,170]],K,6,r,4);
+ s+=txt(40,52,'AI',38,RD,-8)+mark([[30,60],[100,52]],RD,4,r,2);
+ for(let i=0;i<4;i++){const x=60+i*22,y=210+(i%2)*14;s+=mark([[x-6,y],[x+6,y]],RD,4,r,1)+mark([[x,y-6],[x,y+6]],RD,4,r,1)}
+ return s},
+sports(r){let s=`<rect width="400" height="300" fill="${B}"/>`;s+=blob(20,170,360,110,'#fff',r,0);
+ s+=mark([[30,225],[370,225]],K,4,r,3)+mark(circ(200,225,40,22,r),K,4,r,2);
+ s+=`<circle cx="160" cy="110" r="66" fill="${Y}"/>`;s+=mark(circ(160,110,66,66,r),K,7,r,2);
+ s+=mark([[100,80],[160,110],[220,80]],K,5,r,3)+mark([[110,155],[160,110],[210,155]],K,5,r,3)+mark([[160,44],[160,176]],K,5,r,3);
+ s+=`<rect x="262" y="40" width="110" height="100" fill="#fff"/>`;s+=mark([[262,40],[372,40],[372,140],[262,140],[262,40]],K,5,r,3)+mark([[262,64],[372,64]],K,4,r,2);
+ for(let i=0;i<3;i++)for(let j=0;j<2;j++){const x=285+i*30,y=90+j*28;s+=(i+j)%2?mark([[x-8,y-8],[x+8,y+8]],RD,5,r,2)+mark([[x+8,y-8],[x-8,y+8]],RD,5,r,2):mark(circ(x,y,7,7,r,10),K,3,r,1)}
+ s+=txt(40,280,'BOOK · PLAY · MEET',20,K,-2);return s},
+pulse(r){let s=`<rect width="400" height="300" fill="${RD}"/>`;s+=blob(30,30,150,110,Y,r,-4);
+ const h=[[200,250],[110,160],[100,110],[120,70],[160,62],[200,100],[240,62],[280,70],[300,110],[290,160],[200,250]];
+ s+=`<path d="${P(jit(h,r,4))}Z" fill="#fff"/>`+mark(h,K,8,r,4);
+ s+=mark([[0,160],[120,160],[140,120],[165,205],[190,90],[214,190],[232,160],[400,160]],K,7,r,3);
+ s+=`<rect x="300" y="30" width="70" height="70" fill="#fff"/>`;s+=mark([[335,42],[335,88]],RD,13,r,2)+mark([[312,65],[358,65]],RD,13,r,2);
+ s+=txt(46,96,'SOS',36,K,-6);s+=txt(250,280,'24/7',30,'#fff',-3);return s},
+voii(r){let s=`<rect width="400" height="300" fill="#141210"/>`;s+=blob(220,40,160,220,Y,r,2);
+ s+=mark([[60,190],[60,130],[80,80],[130,55],[180,80],[200,130],[200,190]],'#f2ead7',9,r,3);
+ s+=`<rect x="44" y="168" width="40" height="72" rx="12" fill="${RD}"/><rect x="176" y="168" width="40" height="72" rx="12" fill="${RD}"/>`;
+ s+=`<rect x="250" y="70" width="100" height="160" fill="#141210"/>`;s+=mark(circ(300,120,26,26,r),'#f2ead7',5,r,2)+mark(circ(300,190,18,18,r),'#f2ead7',5,r,2);
+ for(let i=0;i<3;i++)s+=mark([[358+i*12,110],[366+i*12,150],[358+i*12,190]],K,4,r,2);
+ for(let i=0;i<6;i++)s+=`<circle cx="${100+(i%2)*16}" cy="${30+Math.floor(i/2)*14}" r="5" fill="#f2ead7"/>`;
+ s+=txt(30,280,'NO LEAK',24,'#f2ead7',-3);return s}
+};
+const projects=[
+];
+document.getElementById('projects').innerHTML=projects.map((p,i)=>`<article class="proj">
+<div class="art"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${p.t} illustration">${art[p.k](R(31+i*97))}</svg></div>
+<div><span class="kind">${p.kind}</span><h3>${p.t}</h3><p>${p.d}</p><ul>${p.tags.map(t=>`<li>${t}</li>`).join('')}</ul>
+<a class="more" href="https://www.behance.net/ortunuslu">View presentation ↗</a></div></article>`).join('');
+
+/* case toggles */
+document.querySelectorAll('.toggle[aria-controls]').forEach(tg=>{const more=document.getElementById(tg.getAttribute('aria-controls'));
+tg.addEventListener('click',()=>{const open=tg.getAttribute('aria-expanded')==='true';tg.setAttribute('aria-expanded',String(!open));more.hidden=open;tg.firstChild.textContent=open?'See the case study ':'Close the case study ';if(!open)more.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'})})});
+/* resume timeline */
+const exp=[
+{w:'10.2026 – Present',r:'Long-term UX/UI Design Intern',o:'Emeklilik Gözetim Merkezi (EGM)',m:'Full-time · Remote'},
+{w:'07.2026 – 09.2026',r:'Interaction Designer (intern)',o:'Product Studio, ODTÜ Teknokent',m:'Ankara, on-site · UI, UX research',b:['2nd batch, Digital Product School Türkiye, supported by UnternehmerTUM (Munich)']},
+{w:'02.2026 – 06.2026',r:'Graduation Project',o:'in collaboration with ikas',m:'METU · UX, UX research'},
+{w:'11.2025 – 05.2026',r:'Student Assistant, İŞKUR Youth Program',o:'Middle East Technical University',m:'Part-time · Ankara, on-site',b:['Faculty of Architecture photo archive (about 5 months): organized and digitized photographs','Plastic recycling workshop (1 month): sorted and processed plastic waste']},
+{w:'07.2025 – 09.2025',r:'Car Courier',o:'GetirKURYE',m:'Full-time · Time-sensitive deliveries under strict deadlines'}
+];
+document.getElementById('tl').innerHTML=exp.map(e=>`<li><span class="when">${e.w}</span><span class="role">${e.r}</span><span class="org">${e.o}</span><span class="meta">${e.m}</span>${e.b?`<ul>${e.b.map(x=>`<li>${x}</li>`).join('')}</ul>`:''}</li>`).join('');
+/* graphic wall */
+const works=[
+{f:'sunrise',t:'Before Sunrise',k:'Poster',w:1061,h:1500,d:'Theatre poster for METU ID409 Theatre Company.'},
+{f:'riso1',t:'Riso loop I',k:'Motion',v:1,w:720,h:720,d:'Risograph-style motion piece.'},
+{f:'dog',t:'Crowned',k:'Collage',w:844,h:1500,d:'Mixed-media digital collage on a road sign.'},
+{f:'cobalt',t:'Cobalt',k:'Photo collage',w:1000,h:1500,d:'Sliced self-portrait over a cobalt ground.'},
+{f:'riso2',t:'Riso loop II',k:'Motion',v:1,w:720,h:720,d:'Risograph-style motion piece.'},
+{f:'sunshine',t:'Sunshine in a bag',k:'Collage',w:844,h:1500,d:''},
+{f:'houses',t:'Houses in the park',k:'Photo collage',w:1001,h:1500,d:'Blue houses and sand, cut through with stripes.'},
+{f:'riso3',t:'Riso loop III',k:'Motion',v:1,w:720,h:720,d:'Risograph-style motion piece.'},
+{f:'night',t:'Night study',k:'Photo edit',w:844,h:1500,d:'A red silhouette in a street at night.'}
+];
+const media=(x,big)=>x.v?`<video src="media/${x.f}.mp4" poster="media/${x.f}.jpg" width="${x.w}" height="${x.h}" muted loop playsinline ${big?'autoplay controls':'autoplay'} preload="metadata" aria-label="${x.t}"></video>`:`<img src="media/${x.f}.jpg" alt="${x.t}, ${x.k.toLowerCase()}" width="${x.w}" height="${x.h}" loading="lazy">`;
+const mason=document.getElementById('mason');
+mason.innerHTML=works.map((x,i)=>`<button type="button" class="piece" data-i="${i}" aria-label="Open ${x.t}">${media(x)}</button>`).join('');
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)mason.querySelectorAll('video').forEach(v=>{v.removeAttribute('autoplay');v.pause()});
+const lb=document.getElementById('lb'),lbM=document.getElementById('lbMedia'),lbC=document.getElementById('lbCap');let cur=0;
+const show=i=>{cur=(i+works.length)%works.length;const x=works[cur];lbM.innerHTML=media(x,1).replace('loading="lazy"','');lbC.textContent=''};
+mason.addEventListener('click',e=>{const b=e.target.closest('.piece');if(!b)return;show(+b.dataset.i);try{lb.showModal()}catch(_){lb.setAttribute('open','')}});
+document.getElementById('lbPrev').onclick=()=>show(cur-1);
+document.getElementById('lbNext').onclick=()=>show(cur+1);
+document.getElementById('lbClose').onclick=()=>lb.close();
+lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+lb.addEventListener('close',()=>{lbM.innerHTML=''});
+document.addEventListener('keydown',e=>{if(!lb.open)return;if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
+
+/* contact stamp */
+{const r=R(77);let s=`<circle cx="100" cy="100" r="92" fill="var(--k)"/>`;
+ s+=mark(circ(100,100,78,78,r),'#f2ead7',4,r,2);
+ s+=txt(52,118,'OU',58,'#ffc61a',-8);
+ s+=txt(62,158,'hire me',14,'#f2ead7',-6,'Rock Salt');
+ document.getElementById('stamp').innerHTML=s}
+}
+</script>
+</body>
+</html>
